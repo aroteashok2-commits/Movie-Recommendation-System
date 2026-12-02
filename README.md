@@ -79,3 +79,10 @@ Movie-Recommendation-System/
 **Movie Recommendation System** — A content-based movie recommender that uses TF-IDF vectorization and cosine similarity to find films with related genres, story descriptions, keywords, cast, and directors.
 
 **Tech stack:** Python, Pandas, Scikit-learn, Streamlit, NLP
+
+## 🚀 Live Demo
+
+![Live Demo]:https://movie-recommendation-system-jqm6zb5przzrr42vud99xj.streamlit.app/
+
+Try the Movie Recommendation System live here:
+👉 [Open Movie Recommendation System](https://movie-recommendation-system-jqm6zb5przzrr42vud99xj.streamlit.app/)
